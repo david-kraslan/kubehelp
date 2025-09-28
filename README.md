@@ -1,5 +1,6 @@
-# 🐳 kubehelp
+# kubehelp
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![kubehelp](docs/logo_kubehelp.png)
 
 **AI-powered Kubernetes log summarizer CLI** – instantly understand pod errors, resource issues, and common failures with actionable insights.
@@ -41,9 +42,9 @@ Before installing and using `kubehelp`, ensure you have:
 
 ## 💻 Installation
 
-git clone https://github.com/david-kraslan/kubehelp.git
-cd kubehelp
-pip install .
+- git clone https://github.com/david-kraslan/kubehelp.git
+- cd kubehelp
+- pip install .
 
 ---
 
