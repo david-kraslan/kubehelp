@@ -1,0 +1,14 @@
+[project]
+name = "kubehelp"
+version = "0.0.1"
+description = "AI-powered Kubernetes helper for log summarization and troubleshooting"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "typer>=0.9",
+    "rich>=13.0",
+]
+
+[project.scripts]
+kubehelp = "kubehelp.cli:app"
